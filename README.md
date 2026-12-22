@@ -6,6 +6,6 @@ Passionate about **systems engineering, low-level programming, system design, so
 
 ### Lead Software Engineer — Bunora Haus
 
-Building **[Bunora Haus](https://github.com/search?q=Bunora-Haus&type=repositories)**, a luxury commerce and experiences platform, independently architected and engineered from backend systems to cloud deployment.
+Building **[Bunora Haus]([https://github.com/search?q=Bunora-Haus&type=repositories](https://bunorahaus.com/))**, a luxury commerce and experiences platform, independently architected and engineered from backend systems to cloud deployment.
 
 **[Bunora Haus Website](https://bunorahaus.com)** · **[GitHub](https://github.com/vernan06)** . **[Bunora Haus Github](https://github.com/Bunora-Haus/Bunora-Haus)**
